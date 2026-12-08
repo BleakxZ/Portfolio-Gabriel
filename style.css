@@ -1,7 +1,7 @@
 :root{
   --tam-titulo:clamp(2.8rem,13vw,8rem);
   --tam-nome:clamp(1.1rem,2.6vw,1.5rem);
-  --tam-cargo:clamp(.8rem,2.4vw,1.4rem);
+  --tam-cargo:var(--tam-nome);
   --t-esq:0;--t-dir:0;--n-esq:0;--c-dir:0;
   --vinho:#8D0404;
   --vinho-escuro:#6b0303;
