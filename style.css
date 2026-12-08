@@ -1,6 +1,6 @@
 :root{
-  --tam-titulo:clamp(2.8rem,13vw,8rem);
-  --tam-nome:clamp(1.1rem,2.6vw,1.5rem);
+  --tam-titulo:clamp(2rem,13vw,8rem);
+  --tam-nome:clamp(.8rem,2.6vw,1.5rem);
   --tam-cargo:var(--tam-nome);
   --t-esq:0;--t-dir:0;--n-esq:0;--c-dir:0;
   --vinho:#8D0404;
@@ -23,11 +23,11 @@ h1:focus,h2:focus{outline:none}
 
 .tela-inicial.ativa{display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;text-align:center;padding:2rem}
 .apresentacao{display:flex;flex-direction:column;width:fit-content;max-width:100%}
-.tela-inicial h1{font-size:var(--tam-titulo);line-height:1.05;letter-spacing:.02em;font-weight:bold;margin-bottom:-.08em}
+.tela-inicial h1{font-size:var(--tam-titulo);line-height:1.05;letter-spacing:.02em;font-weight:bold;margin-bottom:-.08em;white-space:nowrap}
 
 .sub{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.2rem 1rem;width:0;min-width:100%;margin-top:0}
-.nome{font-size:var(--tam-nome);text-align:left;font-weight:bold;margin-left:calc(var(--t-esq) * var(--tam-titulo) - var(--n-esq) * var(--tam-nome))}
-.cargo{font-size:var(--tam-cargo);text-align:right;margin-left:auto;font-weight:bold;margin-right:calc(var(--t-dir) * var(--tam-titulo) - var(--c-dir) * var(--tam-cargo))}
+.nome{font-size:var(--tam-nome);text-align:left;font-weight:bold;margin-left:calc(var(--t-esq) * var(--tam-titulo) - var(--n-esq) * var(--tam-nome));white-space:nowrap}
+.cargo{font-size:var(--tam-cargo);text-align:right;margin-left:auto;font-weight:bold;margin-right:calc(var(--t-dir) * var(--tam-titulo) - var(--c-dir) * var(--tam-cargo));white-space:nowrap}
 
 .letra{display:inline-block}
 .letra > span{display:inline-block;transition:transform .35s cubic-bezier(.34,1.4,.64,1)}
